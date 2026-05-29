@@ -1,0 +1,6 @@
+# Block hidden macOS system junk files
+.DS_Store
+
+# Block automatically generated Python cache directories and files
+__pycache__/
+*.pyc
